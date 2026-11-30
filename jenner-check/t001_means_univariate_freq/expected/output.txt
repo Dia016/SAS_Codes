@@ -1,0 +1,322 @@
+                                                   The Jenner System               06:42 Monday, November 30, 2026     1
+
+                                                  The MEANS Procedure
+
+   Variable       Label                         N             Mean         Std Dev          Minimum          Maximum
+   -----------------------------------------------------------------------------------------------------------------
+   MPG_Highway    Highway miles per gallon    100       27.5000000       4.0214074       17.0000000       33.0000000
+   Length         Length in inches            100      184.2300000       9.1329739      167.0000000      221.0000000
+   Invoice        Invoice price               100    26476.2900000    7235.7113509    17472.0000000    51187.0000000
+   -----------------------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                   Variable:  MPG_Highway  (Highway miles per gallon)
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     27.5    Sum Observations          2750
+                            Std Deviation      4.02140736    Variance            16.1717172
+                            Skewness           -0.8083039    Kurtosis            0.21950362
+                            Uncorrected SS          77226    Corrected SS              1601
+                            Coeff Variation    14.6232995    Std Error Mean      0.40214074
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     27.50000     Std Deviation            4.02141
+                                 Median   28.00000     Variance                16.17172
+                                 Mode     27.00000     Range                   16.00000
+                                                       Interquartile Range      4.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  68.38402    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        33.0
+                                                99%             33.0
+                                                95%             33.0
+                                                90%             32.0
+                                                75% Q3          30.5
+                                                50% Median      28.0
+                                                25% Q1          26.0
+                                                10%             22.0
+                                                5%              19.0
+                                                1%              17.0
+                                                0% Min          17.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               17        90        33        27
+                                               17        78        33        37
+                                               17        19        33        43
+                                               18        94        33        70
+                                               18        52        33        86
+
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  Length  (Length in inches)
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                   184.23    Sum Observations         18423
+                            Std Deviation      9.13297389    Variance            83.4112121
+                            Skewness           0.77868575    Kurtosis            1.47187347
+                            Uncorrected SS        3402327    Corrected SS           8257.71
+                            Coeff Variation    4.95737605    Std Error Mean      0.91329739
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     184.2300     Std Deviation            9.13297
+                                 Median   182.5000     Variance                83.41121
+                                 Mode     177.0000     Range                   54.00000
+                                                       Interquartile Range     14.00000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 6.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  201.7196    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       221.0
+                                                99%            214.5
+                                                95%            197.0
+                                                90%            196.0
+                                                75% Q3         191.0
+                                                50% Median     182.5
+                                                25% Q1         177.0
+                                                10%            174.0
+                                                5%             172.0
+                                                1%             167.5
+                                                0% Min         167.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              167        18       197        57
+                                              168        45       198        12
+                                              169        29       198        86
+                                              170        74       208        95
+                                              171        56       221        90
+
+
+                                                The UNIVARIATE Procedure
+                                          Variable:  Invoice  (Invoice price)
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                 26476.29    Sum Observations       2647629
+                            Std Deviation      7235.71135    Variance            52355518.8
+                            Skewness           1.40139792    Kurtosis            1.65218903
+                            Uncorrected SS     7.52826E10    Corrected SS        5183196357
+                            Coeff Variation    27.3290229    Std Error Mean      723.571135
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     26476.29     Std Deviation               7236
+                                 Median   24780.00     Variance                52355519
+                                 Mode           .      Range                      33715
+                                                       Interquartile Range         6392
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  36.59114    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     51187.0
+                                                99%          49703.0
+                                                95%          42883.5
+                                                90%          38880.0
+                                                75% Q3       28227.0
+                                                50% Median   24780.0
+                                                25% Q1       21834.5
+                                                10%          19384.5
+                                                5%           18328.5
+                                                1%           17639.0
+                                                0% Min       17472.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            17472        93     43093         6
+                                            17806        42     44210        56
+                                            18027        58     44590        10
+                                            18189        20     48219        67
+                                            18243        77     51187        29
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                   Drive train type
+
+                                                                  Cumulative    Cumulative
+                          DriveTrain    Frequency    Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          All                  21     21.00           21        21.00
+                          Front                54     54.00           75        75.00
+                          Rear                 25     25.00          100       100.00
+
+                                                       Model name
+
+                                                                   Cumulative    Cumulative
+                          Model          Frequency    Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          A224 4dr               1      1.00            1         1.00
+                          A248 Pickup            1      1.00            2         2.00
+                          A334 4dr               1      1.00            3         3.00
+                          A494 4dr               1      1.00            4         4.00
+                          A654 4dr               1      1.00            5         5.00
+                          A764 4dr               1      1.00            6         6.00
+                          A804 4dr               1      1.00            7         7.00
+                          A962 SUV               1      1.00            8         8.00
+                          A964 4dr               1      1.00            9         9.00
+                          C113 4dr               1      1.00           10        10.00
+                          C273 4dr               1      1.00           11        11.00
+                          C433 4dr               1      1.00           12        12.00
+                          C469 Wagon             1      1.00           13        13.00
+                          C543 4dr               1      1.00           14        14.00
+                          C703 4dr               1      1.00           15        15.00
+                          C705 2dr               1      1.00           16        16.00
+                          C863 4dr               1      1.00           17        17.00
+                          C903 4dr               1      1.00           18        18.00
+                          E162 4dr               1      1.00           19        19.00
+                          E210 SUV               1      1.00           20        20.00
+                          E322 4dr               1      1.00           21        21.00
+                          E358 Wagon             1      1.00           22        22.00
+                          E482 4dr               1      1.00           23        23.00
+                          E518 Wagon             1      1.00           24        24.00
+                          E556 Pickup            1      1.00           25        25.00
+                          E592 4dr               1      1.00           26        26.00
+                          E594 2dr               1      1.00           27        27.00
+                          E752 4dr               1      1.00           28        28.00
+                          E754 2dr               1      1.00           29        29.00
+                          E792 4dr               1      1.00           30        30.00
+                          E912 4dr               1      1.00           31        31.00
+                          E950 SUV               1      1.00           32        32.00
+                          E952 4dr               1      1.00           33        33.00
+                          G101 4dr               1      1.00           34        34.00
+                          G259 SUV               1      1.00           35        35.00
+                          G261 4dr               1      1.00           36        36.00
+                          G371 4dr               1      1.00           37        37.00
+                          G531 4dr               1      1.00           38        38.00
+                          G643 2dr               1      1.00           39        39.00
+                          G691 4dr               1      1.00           40        40.00
+                          G801 4dr               1      1.00           41        41.00
+                          G839 SUV               1      1.00           42        42.00
+                          G841 4dr               1      1.00           43        43.00
+                          G999 SUV               1      1.00           44        44.00
+                          K150 4dr               1      1.00           45        45.00
+                          K310 4dr               1      1.00           46        46.00
+                          K420 4dr               1      1.00           47        47.00
+                          K506 Wagon             1      1.00           48        48.00
+                          K580 4dr               1      1.00           49        49.00
+                          K740 4dr               1      1.00           50        50.00
+                          K742 2dr               1      1.00           51        51.00
+                          K890 4dr               1      1.00           52        52.00
+                          M199 4dr               1      1.00           53        53.00
+                          M359 4dr               1      1.00           54        54.00
+                          M395 Wagon             1      1.00           55        55.00
+                          M471 2dr               1      1.00           56        56.00
+                          M519 4dr               1      1.00           57        57.00
+                          M555 Wagon             1      1.00           58        58.00
+                          M629 4dr               1      1.00           59        59.00
+                          M631 2dr               1      1.00           60        60.00
+                          M789 4dr               1      1.00           61        61.00
+                          M791 2dr               1      1.00           62        62.00
+                          M829 4dr               1      1.00           63        63.00
+                          M987 SUV               1      1.00           64        64.00
+                          R136 SUV               1      1.00           65        65.00
+                          R138 4dr               1      1.00           66        66.00
+                          R248 4dr               1      1.00           67        67.00
+                          R408 4dr               1      1.00           68        68.00
+                          R568 4dr               1      1.00           69        69.00
+                          R678 4dr               1      1.00           70        70.00
+                          R680 2dr               1      1.00           71        71.00
+                          R718 4dr               1      1.00           72        72.00
+                          R838 4dr               1      1.00           73        73.00
+                          R876 SUV               1      1.00           74        74.00
+                          R878 4dr               1      1.00           75        75.00
+                          S187 4dr               1      1.00           76        76.00
+                          S457 4dr               1      1.00           77        77.00
+                          S617 4dr               1      1.00           78        78.00
+                          S925 SUV               1      1.00           79        79.00
+                          S927 4dr               1      1.00           80        80.00
+                          T236 4dr               1      1.00           81        81.00
+                          T396 4dr               1      1.00           82        82.00
+                          T432 Wagon             1      1.00           83        83.00
+                          T506 4dr               1      1.00           84        84.00
+                          T666 4dr               1      1.00           85        85.00
+                          T668 2dr               1      1.00           86        86.00
+                          T826 4dr               1      1.00           87        87.00
+                          T866 4dr               1      1.00           88        88.00
+                          T976 4dr               1      1.00           89        89.00
+                          V173 SUV               1      1.00           90        90.00
+                          V285 4dr               1      1.00           91        91.00
+                          V321 Wagon             1      1.00           92        92.00
+                          V445 4dr               1      1.00           93        93.00
+                          V557 2dr               1      1.00           94        94.00
+                          V715 4dr               1      1.00           95        95.00
+                          V717 2dr               1      1.00           96        96.00
+                          V755 4dr               1      1.00           97        97.00
+                          V875 4dr               1      1.00           98        98.00
+                          V913 SUV               1      1.00           99        99.00
+                          V915 4dr               1      1.00          100       100.00
+
+                                                     Vehicle type
+
+                                                                Cumulative    Cumulative
+                            Type      Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            SUV              12     12.00           12        12.00
+                            Sedan            66     66.00           78        78.00
+                            Sports           12     12.00           90        90.00
+                            Truck             2      2.00           92        92.00
+                            Wagon             8      8.00          100       100.00

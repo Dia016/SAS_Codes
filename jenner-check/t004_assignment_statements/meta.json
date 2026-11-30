@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_assignment_statements",
+  "source_file": "Assignment Statements",
+  "source_blob_sha": "54ee66d6fc34e036d63d9e1b534ff106c0bed720",
+  "source_commit": "506caa6344d7232ffd80f1c9de17017e9bf731d8",
+  "notes": "cars_new and storm_wingavg steps; the pg1.storm_range input is replaced by 3 inline rows"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_variables_where",
+  "source_file": "Create Macro Variable",
+  "source_blob_sha": "43d69d4a418cdf5c81e58ac916684cb0efda53cd",
+  "source_commit": "506caa6344d7232ffd80f1c9de17017e9bf731d8",
+  "notes": "%let-driven WHERE filters; pg1.storm_summary replaced by 6 inline rows; the two Zion/np_species steps omitted"
+}

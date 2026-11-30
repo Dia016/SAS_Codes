@@ -1,0 +1,142 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* do while / do until / do  */
+5          data invest;
+6          do year=1 to 30 ;
+7          i = year+1 ;
+8          x+2000;
+9          output ;
+10         End;
+11         drop i year;
+12         Run;
+NOTE: DATA WORK.INVEST
+
+
+NOTE: The data set WORK.INVEST has 30 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13         proc print data=invest;
+14         run;
+NOTE: PROC PRINT data=WORK.INVEST
+
+NOTE: PROC PRINT completed: 30 observations printed, 1 variables
+15
+16         data abs;
+17         a=1;
+18         do while(a<=3);
+19         b=1;
+20         do while(b<=3); output;
+21         b=b+1;
+22         end;
+23         a=a+1;
+24         end;
+25         run;
+NOTE: DATA WORK.ABS
+
+
+NOTE: The data set WORK.ABS has 9 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26         proc print data=abs;
+27         run;
+NOTE: PROC PRINT data=WORK.ABS
+
+NOTE: PROC PRINT completed: 9 observations printed, 2 variables
+28
+29
+30         data h;
+31         do i = 1 to 10 ;
+32         j =  i **2 ;
+33         output;
+34         end;
+35         drop i ;
+36         run;
+NOTE: DATA WORK.H
+
+
+NOTE: The data set WORK.H has 10 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+37         proc print data=h;
+38         run;
+NOTE: PROC PRINT data=WORK.H
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+39
+40         /* PROC TRANSPOSE */
+41         data mh;
+42         input pid visit$ dose$ @@;
+43         datalines;
+47         ;
+NOTE: DATA WORK.MH
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.MH has 9 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+48         proc sort data=mh;
+49         by visit ;
+50         run;
+NOTE: PROC SORT data=WORK.MH
+
+NOTE: There were 9 observations read from the data set WORK.MH.
+NOTE: The data set WORK.MH has 9 observations and 3 variables.
+NOTE: PROC SORT statement used.
+51         proc transpose data=mh out=mhh ;
+52         var dose  ;
+53         by visit ;
+54         run;
+NOTE: PROC TRANSPOSE data=WORK.MH
+
+NOTE: The data set WORK.MHH has 3 observations and 5 variables.
+55         proc print data=mh;
+56         run;
+NOTE: PROC PRINT data=WORK.MH
+
+NOTE: PROC PRINT completed: 9 observations printed, 3 variables
+57
+58         proc print data=mhh;
+59         run;
+NOTE: PROC PRINT data=WORK.MHH
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables
+60         data prod_sales;
+61         input pcode $ m1-m6;
+62         datalines;
+66         ;
+NOTE: DATA WORK.PROD_SALES
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.PROD_SALES has 3 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+67         proc sort data=prod_sales ;
+68         by pcode ;
+69         run;
+NOTE: PROC SORT data=WORK.PROD_SALES
+
+NOTE: There were 3 observations read from the data set WORK.PROD_SALES.
+NOTE: The data set WORK.PROD_SALES has 3 observations and 7 variables.
+NOTE: PROC SORT statement used.
+70         proc transpose data=prod_sales out=ty ;
+71         by pcode ;
+72         var m1-m6;
+73         where pcode = 'P101';
+74         run;
+NOTE: PROC TRANSPOSE data=WORK.PROD_SALES
+
+NOTE: The data set WORK.TY has 6 observations and 3 variables.
+75         proc print data=ty ;
+76         run;
+NOTE: PROC PRINT data=WORK.TY
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables

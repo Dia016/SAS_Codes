@@ -1,0 +1,105 @@
+                                                   The Jenner System               06:42 Monday, November 30, 2026     1
+
+                         Obs    Name        M_Name    S_Name     a                       b
+
+                          1     Kamirred    jagan     reddy      Kamirred Jagan Reddy    K j r
+                          2     Aditya      desh      pande      Aditya Desh Pande       A d p
+                          3     ankit       patel     rathod     Ankit Patel Rathod      A p r
+                          4     arya        sakpal    gayatri    Arya Sakpal Gayatri     A s g
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     2
+
+------------------------------------------------------- Gender=F -------------------------------------------------------
+
+                                          name of the
+                          Age in years      student      Height in inches    Weight in pounds
+
+                                11          Diana               53.0                62.5
+                                11          Rosa                52.5                58.0
+                                12          Hannah              57.0                78.0
+                                12          Priya               55.5                75.0
+                                13          Fiona               60.5                92.0
+                                13          Nadia               61.8                93.0
+                                14          Bethany             63.8               105.0
+                                14          Lily                62.0                97.5
+                                15          Julia               64.0               108.0
+                          ------------                   ----------------    ----------------
+                               Sex                             530.1               769.0
+
+------------------------------------------------------- Gender=M -------------------------------------------------------
+
+                                          name of the
+                          Age in years      student      Height in inches    Weight in pounds
+
+                                11          Ivan                55.8                72.0
+                                12          Carlos              58.5                88.0
+                                12          Marco               59.3                85.0
+                                13          Amir                61.2                95.0
+                                13          Quinn               63.0               100.0
+                                14          George              65.5               115.0
+                                14          Samuel              66.0               120.0
+                                15          Ethan               68.0               130.0
+                                15          Oscar               67.2               128.0
+                                16          Kevin               70.5               145.0
+                          ------------                   ----------------    ----------------
+                               Sex                             635.0              1078.0
+                                                         ================    ================
+                                                              1165.1              1847.0
+
+
+                                                     last occurance                06:42 Monday, November 30, 2026     3
+
+                                    Obs    Name      Sex    Age    Height    Weight
+
+                                     1     Rosa       F      11     52.5        58
+                                     2     Priya      F      12     55.5        75
+                                     3     Quinn      M      13     63.0       100
+                                     4     Samuel     M      14     66.0       120
+                                     5     Oscar      M      15     67.2       128
+                                     6     Kevin      M      16     70.5       145
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     4
+                                                     first occurance
+
+                                    Obs    Name       Sex    Age    Height    Weight
+
+                                     1     Diana       F      11     53.0       62.5
+                                     2     Carlos      M      12     58.5       88.0
+                                     3     Amir        M      13     61.2       95.0
+                                     4     Bethany     F      14     63.8      105.0
+                                     5     Ethan       M      15     68.0      130.0
+                                     6     Kevin       M      16     70.5      145.0
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     5
+
+                                                    unique occrance
+
+                                     Obs    Name     Sex    Age    Height    Weight
+
+                                      1     Kevin     M      16     70.5       145
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     6
+
+
+                                                       duplicates
+
+                                    Obs    Name      Sex    Age    Height    Weight
+
+                                      1    Ivan       M      11     55.8       72.0
+                                      2    Rosa       F      11     52.5       58.0
+                                      3    Hannah     F      12     57.0       78.0
+                                      4    Marco      M      12     59.3       85.0
+                                      5    Priya      F      12     55.5       75.0
+                                      6    Fiona      F      13     60.5       92.0
+                                      7    Nadia      F      13     61.8       93.0
+                                      8    Quinn      M      13     63.0      100.0
+                                      9    George     M      14     65.5      115.0
+                                     10    Lily       F      14     62.0       97.5
+                                     11    Samuel     M      14     66.0      120.0
+                                     12    Julia      F      15     64.0      108.0
+                                     13    Oscar      M      15     67.2      128.0
+

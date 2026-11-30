@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_aggregate_functions",
+  "source_file": "drop-Title-Aggrigate functions",
+  "source_blob_sha": "de458ac3457a2cf03b55a051f9c878c79eda6c4e",
+  "source_commit": "506caa6344d7232ffd80f1c9de17017e9bf731d8",
+  "notes": "Aggregate-function DATA step and PROC PRINT with SUM; trailing section of the file, unmodified"
+}

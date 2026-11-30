@@ -1,0 +1,57 @@
+                                                   The Jenner System               06:42 Monday, November 30, 2026     1
+
+                                                                                    Max
+                                                                                   Wind
+                                Obs    Basin    Name     StartDate      EndDate     MPH
+
+                                 1      NA      IRMA     30AUG2017    12SEP2017     185
+                                 2      NA      MARIA    16SEP2017    30SEP2017     175
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     2
+
+                                                  The MEANS Procedure
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    MaxWindMPH     2     180.0000000       7.0710678     175.0000000     185.0000000
+                    MinPressure    2     911.0000000       4.2426407     908.0000000     914.0000000
+                    --------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     3
+
+                                                                                     Max
+                                                                                    Wind
+                               Obs    Basin    Name       StartDate      EndDate     MPH
+
+                                4      SP      WINSTON    07FEB2016    21FEB2016     185
+                                5      SP      FANTALA    11APR2016    23APR2016     160
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     4
+
+                                                  The MEANS Procedure
+
+                    Variable       N            Mean         Std Dev         Minimum         Maximum
+                    --------------------------------------------------------------------------------
+                    MaxWindMPH     2     172.5000000      17.6776695     160.0000000     185.0000000
+                    MinPressure    2     897.0000000      18.3847763     884.0000000     910.0000000
+                    --------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     5
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                          MaxWindMPH    Frequency    Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          160                   1     50.00            1        50.00
+                          185                   1     50.00            2       100.00
+
+                                                                   Cumulative    Cumulative
+                          MinPressure    Frequency    Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          884                    1     50.00            1        50.00
+                          910                    1     50.00            2       100.00

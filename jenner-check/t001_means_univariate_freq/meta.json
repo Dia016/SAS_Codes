@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_univariate_freq",
+  "source_file": "Mean/Univariate/Freq/M-U-F",
+  "source_blob_sha": "75f4cffc89d966eed396b8b8463184c4ea66c90c",
+  "source_commit": "506caa6344d7232ffd80f1c9de17017e9bf731d8",
+  "notes": "PROC MEANS/UNIVARIATE/FREQ on sashelp.cars (first three steps of the file, unmodified)"
+}

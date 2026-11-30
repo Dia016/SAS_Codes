@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-11-30",
+  "_captured_run_id": "r_2a2658db0a6448babc7d6ce24b891082",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.INVEST has 30 observations and 1 variables.",
+    "NOTE: PROC PRINT completed: 30 observations printed, 1 variables",
+    "NOTE: The data set WORK.ABS has 9 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
