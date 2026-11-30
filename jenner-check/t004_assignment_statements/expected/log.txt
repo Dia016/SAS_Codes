@@ -1,0 +1,78 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* pg1 is the course library; a few rows stand in for its tables */
+5          data storm_range;
+6          	input Name $ wind1 wind2 wind3 wind4;
+7          	datalines;
+11         ;
+12         run;
+NOTE: DATA WORK.STORM_RANGE
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.STORM_RANGE has 3 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+13
+14         data cars_new;
+15         set sashelp.cars;
+16         where origin ne "USA";
+17         profit=MSRP-Invoice;
+18         Source="Non-UsCars";
+19         format profit dollar10.;
+20         keep Make Model MSRP Invoice profit Source;
+21         run;
+NOTE: DATA WORK.CARS_NEW
+
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+      WHERE origin not = 'USA';
+NOTE: The data set WORK.CARS_NEW has 100 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+22         proc print data=cars_new(obs=10);
+23         run;
+NOTE: PROC PRINT data=WORK.CARS_NEW
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+24
+25         data storm_wingavg;
+26         	set storm_range;
+27         	*Add assignment statements;
+28         	WindAvh=mean(wind1, wind2, wind3, wind4);
+29         	WindRange= range(wind1, wind2, wind3, wind4);
+30         run;
+NOTE: DATA WORK.STORM_WINGAVG
+
+
+NOTE: There were 3 observations read from the data set WORK.STORM_RANGE.
+NOTE: The data set WORK.STORM_WINGAVG has 3 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+31
+32         /* Alternativly */
+33         data storm_wingavg;
+34         	set storm_range;
+35         	*Add assignment statements;
+36         	WindAvh=mean(wind1, wind2, wind3, wind4);
+37         	WindRange= range(of wind1-wind4);
+38         run;
+NOTE: DATA WORK.STORM_WINGAVG
+
+
+NOTE: There were 3 observations read from the data set WORK.STORM_RANGE.
+NOTE: The data set WORK.STORM_WINGAVG has 3 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+39         proc print data=storm_wingavg;
+40         run;
+NOTE: PROC PRINT data=WORK.STORM_WINGAVG
+
+NOTE: PROC PRINT completed: 3 observations printed, 7 variables

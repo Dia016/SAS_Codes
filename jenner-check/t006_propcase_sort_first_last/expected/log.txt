@@ -1,0 +1,123 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* propcase*/
+5          Data Task1;
+6          	input Name $ M_Name $ S_Name $;
+7          	a=Catx(' ', Propcase(Name), Propcase(M_name), Propcase(S_name));
+8          	b=substr(propcase(name), 1 , 1) ||' '|| substr(M_name, 1, 1)
+9          		||' '||substr(s_name, 1, 1);
+10         	datalines;
+16         ;
+17         run;
+NOTE: DATA WORK.TASK1
+
+NOTE: Processing inline DATALINES (5 lines)
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+
+NOTE: The data set WORK.TASK1 has 4 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18         proc print data=Task1;
+19         run;
+NOTE: PROC PRINT data=WORK.TASK1
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables
+20
+21         data name;
+22         	input NAME & $ 25.;
+23         	a=PROPCASE(NAME);
+24         	datalines;
+30         ;
+31         run;
+NOTE: DATA WORK.NAME
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: The data set WORK.NAME has 5 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+32
+33
+34
+35         proc sort data=SASHELP.CLASS out=sorted;
+36         	by SEX AGE;
+37         run;
+NOTE: PROC SORT data=SASHELP.CLASS
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.SORTED has 19 observations and 5 variables.
+NOTE: PROC SORT statement used.
+38
+39         proc print data=sorted label split='_';
+40         	id AGE;
+41         	label name='name of the_student';
+42         	sum _numeric_;
+43         	by SEX;
+44         run;
+NOTE: PROC PRINT data=WORK.SORTED
+
+NOTE: PROC PRINT completed: 19 observations printed, 4 variables
+45
+46
+47
+48         /* First & Last */
+49         proc sort data=SASHELP.class out= last ;
+50         by age ;
+51         run ;
+NOTE: PROC SORT data=SASHELP.CLASS
+
+NOTE: There were 19 observations read from the data set SASHELP.CLASS.
+NOTE: The data set WORK.LAST has 19 observations and 5 variables.
+NOTE: PROC SORT statement used.
+52         data unique_ last_ first_ dummy ;
+53         set last ;
+54         by age ;
+55         * unique occurance ;
+56         if last.age and first.age then output unique_;
+57         if last.age then output last_ ;
+58         if first.age then output first_ ;
+59         else  output dummy ;
+60         run;
+NOTE: DATA WORK.UNIQUE_ WORK.LAST_ WORK.FIRST_ WORK.DUMMY
+
+NOTE: Multi-output DATA step splits stream into: unique_ last_ first_ dummy
+
+NOTE: There were 19 observations read from the data set WORK.LAST.
+NOTE: The data set WORK.UNIQUE_ has 1 observations and 5 variables.
+NOTE: The data set WORK.LAST_ has 6 observations and 5 variables.
+NOTE: The data set WORK.FIRST_ has 6 observations and 5 variables.
+NOTE: The data set WORK.DUMMY has 13 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+61         proc print data=last_ ;
+62         title1 'last occurance' ;
+63         run;title1;
+NOTE: PROC PRINT data=WORK.LAST_
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables
+64         proc print data=first_;
+65         title2 ' first occurance' ;
+66         run; title2;
+NOTE: PROC PRINT data=WORK.FIRST_
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables
+67         proc print data=unique_ ;
+68         title3 'unique occrance' ;
+69         run;title3;
+NOTE: PROC PRINT data=WORK.UNIQUE_
+
+NOTE: PROC PRINT completed: 1 observations printed, 5 variables
+70         proc print data=dummy ;
+71         title4 'duplicates';
+72         run;title4;
+NOTE: PROC PRINT data=WORK.DUMMY
+
+NOTE: PROC PRINT completed: 13 observations printed, 5 variables
+73
+74
+75

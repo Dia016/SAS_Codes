@@ -1,0 +1,25 @@
+                                                   The Jenner System               06:42 Monday, November 30, 2026     1
+
+                       Obs    Make      Model        MSRP    Invoice        profit    Source
+
+                         1    Make A    A334 4dr    24620     21911         $2,709    Non-UsCars
+                         2    Make A    A764 4dr    23010     20478         $2,532    Non-UsCars
+                         3    Make A    A804 4dr    32010     28488         $3,522    Non-UsCars
+                         4    Make A    E162 4dr    20645     18993         $1,652    Non-UsCars
+                         5    Make A    E592 4dr    26255     24154         $2,101    Non-UsCars
+                         6    Make A    G643 2dr    48970     43093         $5,877    Non-UsCars
+                         7    Make A    G839 SUV    41670     37086         $4,584    Non-UsCars
+                         8    Make A    K420 4dr    29500     26550         $2,950    Non-UsCars
+                         9    Make A    K890 4dr    23890     21501         $2,389    Non-UsCars
+                        10    Make A    M471 2dr    49000     44590         $4,410    Non-UsCars
+
+
+                                                   The Jenner System               06:42 Monday, November 30, 2026     2
+
+                                                                               Wind     Wind
+                           Obs    Name    wind1    wind2    wind3    wind4     Avh     Range
+
+                            1     ALEX      40       55       60       45     50.00      20
+                            2     BETA      35       50       70       65     55.00      35
+                            3     CARL      80       90      100       85     88.75      20
+

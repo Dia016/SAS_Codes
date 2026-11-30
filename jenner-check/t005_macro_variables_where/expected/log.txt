@@ -1,0 +1,65 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock rows with the shape of pg1.storm_summary */
+5          libname pg1 "%sysfunc(pathname(work))";
+NOTE: Library PG1 assigned path=/tmp/work/r_7ee69e34f2cd47c799b92f335f062046/work/fb1e6d5c-59c4-4fca-b906-08b837235545.
+6          data pg1.storm_summary;
+7          	input Basin $ Name $ StartDate :date9. EndDate :date9. MaxWindMPH MinPressure;
+8          	format StartDate EndDate date9.;
+9          	datalines;
+16         ;
+17         run;
+NOTE: DATA PG1.STORM_SUMMARY
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: The data set PG1.STORM_SUMMARY has 6 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18
+19         /* CREATE THE MACRA VARIABLE */
+20         %let WindSpeed=156;
+21         %let BasinCode=NA;
+22         %let Date=01Jan2000;
+23         proc print data=pg1.storm_summary;
+24         where MaxWindMPH>=&WindSpeed and Basin="&Basincode" and StartDate>="&Date"d;
+25         var Basin Name StartDate EndDate MaxWindMPH ;
+26         run;
+NOTE: PROC PRINT data=PG1.STORM_SUMMARY
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
+27
+28         proc means data=pg1.storm_summary;
+29         where MaxWindMPH>=&WindSpeed and Basin="&Basincode" and StartDate>="&Date"d;
+30         var MaxWindMPH MinPressure;
+31         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+32
+33         %let WindSpeed=156;
+34         %let BasinCode=SP;
+35         %let Date=01Jan2000;
+36         proc print data=pg1.storm_summary;
+37         where MaxWindMPH>=&WindSpeed and Basin="&Basincode" and StartDate>="&Date"d;
+38         var Basin Name StartDate EndDate MaxWindMPH ;
+39         run;
+NOTE: PROC PRINT data=PG1.STORM_SUMMARY
+
+NOTE: PROC PRINT completed: 2 observations printed, 5 variables
+40
+41         proc means data=pg1.storm_summary;
+42         where MaxWindMPH>=&WindSpeed and Basin="&Basincode" and StartDate>="&Date"d;
+43         var MaxWindMPH MinPressure;
+44         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+45
+46         proc freq data=pg1.storm_summary;
+47         where MaxWindMPH>=&WindSpeed and Basin="&Basincode" and StartDate>="&Date"d;
+48         tables MaxWindMPH MinPressure;
+49         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

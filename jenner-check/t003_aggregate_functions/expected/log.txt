@@ -1,0 +1,43 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*
+5          	Aggrigate functions
+6          	SUM MEAN MIN MAX STD IQR VAR Q1 <mode>
+7          	*/
+8          data aggr (drop=q1-q5);
+9          	input id q1-q5;
+10         	sum_=sum(of q1-q5);
+11         	avg_=mean(of q1-q5);
+12         	std_=round(std(of q1-q5), .1);
+13         	min_=min(of q1-q5);
+14         	max_=max(of q1-q5);
+15         	var_=round(var(q1, q2, q3, q4, q5), .1);
+16         	abs_=abs(avg_);
+17         	sqrt_avg=round(sqrt(avg_), .1);
+18         	exp_avg=round(exp(avg_), .1);
+19         	log_avg=round(log(avg_), .2);
+20         	date=today();
+21         	datalines;
+26         ;
+27
+NOTE: DATA WORK.AGGR
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: The data set WORK.AGGR has 4 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+28         proc print data=aggr noobs;
+29         	format date date9.;
+30         	var date;
+31         	sum sum_ avg_ std_ min_ max_ var_;
+32         run;
+NOTE: PROC PRINT data=WORK.AGGR
+
+NOTE: PROC PRINT completed: 4 observations printed, 7 variables
+33
+34
+35

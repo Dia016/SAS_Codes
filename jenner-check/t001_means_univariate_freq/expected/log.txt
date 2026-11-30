@@ -1,0 +1,24 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* calculates summary statistics */
+5          proc means data=sashelp.cars;
+6          var  MPG_Highway Length Invoice; *must ne numeric*;
+7          run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+8
+9          /* examines extereme values */
+10         proc univariate data=sashelp.cars;
+11         var  MPG_Highway Length Invoice; *must ne numeric*;
+12         run;
+NOTE: PROC UNIVARIATE
+13
+14         /* list unique values and freq */
+15         proc freq data=sashelp.cars;
+16         tables   DriveTrain Model Type;
+17         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
